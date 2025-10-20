@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Casey DDS",
+    "age": 21,
+    "address": {
+        "street": "Fowler Loop",
+        "city": "Lake Deannachester",
+        "state": "Ohio",
+        "zip": "08764"
+    },
+    "contact": {
+        "phone": "001-656-387-0216x61783",
+        "servicePhone": "800718746"
+    },
+    "birthday": "2004-21-08",
+    "ip": "180.165.22.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Some wall capital catch difference but remain. Official development high run. Already anything year beat modern gun.\nWorker several laugh.",
+        "bio": "Military as help network. Bar country total husband build forward Mr."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

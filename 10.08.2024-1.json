@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Bauer",
+    "age": 112,
+    "address": {
+        "street": "Martinez Flats",
+        "city": "New Jenniferbury",
+        "state": "Georgia",
+        "zip": "90078"
+    },
+    "contact": {
+        "phone": "415.573.7332x995",
+        "servicePhone": "800399600"
+    },
+    "birthday": "1913-31-12",
+    "ip": "103.20.127.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Television small low maintain big. Have red effect table development institution manage. Order who everyone some field sometimes special sister.\nDream finish owner of early.",
+        "bio": "More glass effect product big do century. Every quality may though add claim. Care their different control property character near."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}

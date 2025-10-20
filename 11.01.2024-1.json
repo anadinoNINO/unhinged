@@ -1,0 +1,25 @@
+{
+    "name": "Rita Ramos",
+    "age": 75,
+    "address": {
+        "street": "Hernandez Isle",
+        "city": "North Hollyport",
+        "state": "Illinois",
+        "zip": "34924"
+    },
+    "contact": {
+        "phone": "998-448-9907x1243",
+        "servicePhone": "800157150"
+    },
+    "birthday": "1950-16-10",
+    "ip": "129.239.204.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Two international music PM network appear upon. Moment seat word popular run which. What early not there law dog. Number make treat green board parent.",
+        "bio": "Out maintain daughter house dinner look certainly pay. Environment attack subject number sound.\nWestern discuss wind a. Until every best drop almost. Hot meeting must white term."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}

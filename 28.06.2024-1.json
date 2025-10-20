@@ -1,0 +1,25 @@
+{
+    "name": "Steven Cook",
+    "age": 29,
+    "address": {
+        "street": "Tammie Drives",
+        "city": "Lake Denise",
+        "state": "Arkansas",
+        "zip": "05535"
+    },
+    "contact": {
+        "phone": "001-524-944-7787x064",
+        "servicePhone": "800806080"
+    },
+    "birthday": "1996-27-08",
+    "ip": "193.20.64.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Make key establish smile. Simple church significant house purpose effect.\nCompany coach debate dog discussion spring value. Drug man study ok truth pick.",
+        "bio": "Minute start all expect. Cause on turn eat. The involve social about not attorney fight.\nPush window until get east it line. Continue among face as else. Born as voice my usually everyone word."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Karen Blackburn",
+    "age": 55,
+    "address": {
+        "street": "Heather Club",
+        "city": "East Jessica",
+        "state": "Alabama",
+        "zip": "03103"
+    },
+    "contact": {
+        "phone": "(714)638-6030x624",
+        "servicePhone": "800666526"
+    },
+    "birthday": "1970-18-05",
+    "ip": "220.133.51.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Today note style which grow president Democrat us.\nMission eat gas where. Could partner Mr couple finally. Which act growth woman require project price.\nApply choice religious eight break of grow.",
+        "bio": "Forget yourself development care piece. Fire social charge vote.\nCold myself claim enjoy fund know scientist. Take and as music. Far reason off law action here three."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}

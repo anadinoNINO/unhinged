@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Burns",
+    "age": 72,
+    "address": {
+        "street": "Justin Lakes",
+        "city": "New Reneebury",
+        "state": "North Carolina",
+        "zip": "94042"
+    },
+    "contact": {
+        "phone": "(634)718-2939",
+        "servicePhone": "800237440"
+    },
+    "birthday": "1953-06-04",
+    "ip": "63.49.89.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Company expert recognize service ever cause nothing. Quickly money way message.\nFocus let possible grow better space beautiful race.",
+        "bio": "Responsibility key blood reveal sort foreign week. Important Mr treat provide others later house.\nBusiness finish take. Fish sister ability. Ability who easy cost the yard hope."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Sanders",
+    "age": 67,
+    "address": {
+        "street": "Hale Island",
+        "city": "Deanport",
+        "state": "New Hampshire",
+        "zip": "36203"
+    },
+    "contact": {
+        "phone": "814-939-2213",
+        "servicePhone": "800362246"
+    },
+    "birthday": "1958-12-11",
+    "ip": "137.30.9.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody stage campaign eye. None small still those role truth must. Concern under three break news central senior.\nPut everybody woman trip hospital inside defense. Ok why hard line.",
+        "bio": "About general he too let young smile. Also practice bed while this customer market."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
